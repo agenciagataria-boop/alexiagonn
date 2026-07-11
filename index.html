@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aléxia Gonçalves · Estrategista Sênior · @alexiagonn</title>
+<meta name="description" content="Estratégia, branding e assessoria de comunicação para marcas e criadores de conteúdo. Aléxia Gonçalves, estrategista sênior.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Ephesis&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --branco:#FFFFFF;
+    --papel:#FBF8F4;
+    --preto:#171310;
+    --marrom:#5B3A26;
+    --marrom-esc:#3B2416;
+    --rosa:#FF2D78;
+    --tint:#F3EAE1;
+    --cinza:#4A4038;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Archivo',sans-serif;
+    background:var(--branco);
+    color:var(--preto);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--rosa);color:var(--branco)}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--rosa);outline-offset:3px}
+
+  .display{
+    font-weight:900;
+    font-stretch:115%;
+    text-transform:uppercase;
+    letter-spacing:-.02em;
+    line-height:.92;
+  }
+  .script{
+    font-family:'Ephesis',cursive;
+    text-transform:none;
+    font-weight:400;
+    color:var(--rosa);
+    letter-spacing:0;
+    line-height:.8;
+  }
+  .eyebrow{
+    font-size:.72rem;
+    font-weight:700;
+    letter-spacing:.35em;
+    text-transform:uppercase;
+    color:var(--rosa);
+  }
+  .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(1.2rem,4vw,3rem)}
+  section{padding:clamp(4rem,9vw,7.5rem) 0}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--tint);
+  }
+  .nav-inner{
+    max-width:1200px;margin:0 auto;
+    padding:.9rem clamp(1.2rem,4vw,3rem);
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  }
+  .brand{
+    font-weight:900;font-stretch:115%;text-transform:uppercase;
+    letter-spacing:.02em;font-size:1rem;text-decoration:none;white-space:nowrap;
+  }
+  .nav-links{display:flex;gap:1.6rem;list-style:none}
+  .nav-links a{
+    text-decoration:none;font-size:.72rem;font-weight:700;
+    letter-spacing:.22em;text-transform:uppercase;
+    padding:.3rem 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s;
+  }
+  .nav-links a:hover{border-color:var(--rosa);color:var(--rosa)}
+  .btn{
+    display:inline-block;background:var(--rosa);color:var(--branco);
+    font-weight:800;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;
+    padding:.85rem 1.6rem;text-decoration:none;border:2px solid var(--rosa);
+    transition:background .2s,color .2s;white-space:nowrap;
+  }
+  .btn:hover{background:var(--preto);border-color:var(--preto);color:var(--branco)}
+  .btn-dark{background:var(--preto);border-color:var(--preto)}
+  .btn-dark:hover{background:var(--rosa);border-color:var(--rosa)}
+  .btn-ghost{background:transparent;color:var(--preto);border-color:var(--preto)}
+  .btn-ghost:hover{background:var(--preto);color:var(--branco)}
+  @media(max-width:820px){.nav-links{display:none}}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:var(--papel);
+    padding:clamp(4rem,10vw,7rem) 0 0;
+    position:relative;overflow:hidden;
+  }
+  .hero-inner{text-align:center;position:relative;z-index:2}
+  .hero .eyebrow{display:block;margin-bottom:1.6rem;color:var(--marrom)}
+  .hero h1{
+    font-size:clamp(2.6rem,9.5vw,7.2rem);
+    max-width:14ch;margin:0 auto;
+  }
+  .hero h1 .script{
+    font-size:clamp(3.4rem,12vw,9.2rem);
+    display:inline-block;transform:rotate(-4deg) translateY(.06em);
+  }
+  .hero p.sub{
+    max-width:46ch;margin:2rem auto 0;
+    color:var(--cinza);font-size:clamp(.95rem,1.4vw,1.1rem);
+  }
+  .hero-ctas{margin:2.4rem 0 5.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+  .hero-credit{
+    font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;
+    color:var(--marrom);margin-bottom:4rem;display:block;
+  }
+
+  /* fitas */
+  .tape-zone{position:relative;height:120px;overflow:hidden}
+  .tape{
+    position:absolute;left:-6%;width:112%;
+    padding:.55rem 0;overflow:hidden;white-space:nowrap;
+  }
+  .tape-track{display:inline-block;animation:roll 28s linear infinite}
+  .tape span{
+    font-weight:900;font-stretch:115%;font-size:.82rem;
+    letter-spacing:.3em;text-transform:uppercase;padding:0 1.2rem;
+  }
+  .tape-rosa{background:var(--rosa);color:var(--branco);transform:rotate(-3deg);top:26px}
+  .tape-preta{background:var(--preto);color:var(--rosa);transform:rotate(2.2deg);top:56px}
+  @keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){
+    .tape-track{animation:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* ---------- MARCAS STRIP ---------- */
+  .marcas-strip{background:var(--branco);padding:2.6rem 0;border-bottom:1px solid var(--tint)}
+  .marcas-strip .eyebrow{display:block;text-align:center;color:var(--marrom);margin-bottom:1.4rem}
+  .marcas-list{
+    display:flex;flex-wrap:wrap;justify-content:center;
+    gap:.6rem 2.4rem;max-width:1050px;margin:0 auto;padding:0 1.2rem;
+  }
+  .marcas-list span{
+    font-weight:900;font-stretch:115%;text-transform:uppercase;
+    font-size:clamp(.95rem,1.8vw,1.3rem);color:var(--marrom);letter-spacing:.02em;
+  }
+  .marcas-list span:nth-child(3n){color:var(--preto)}
+  .marcas-list span:nth-child(4n){color:var(--rosa)}
+
+  /* ---------- SOBRE ---------- */
+  .sobre{background:var(--branco)}
+  .sobre-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,5rem);align-items:start}
+  .sobre h2{font-size:clamp(2rem,4.6vw,3.4rem);margin:1rem 0 1.6rem}
+  .sobre h2 .script{font-size:clamp(2.8rem,6vw,4.6rem)}
+  .sobre p{color:var(--cinza);margin-bottom:1.1rem;max-width:56ch}
+  .stats{display:grid;gap:1rem;margin-top:.6rem}
+  .stat{background:var(--tint);padding:1.6rem 1.8rem}
+  .stat b{
+    display:block;font-weight:900;font-stretch:115%;
+    font-size:clamp(2rem,3.6vw,2.8rem);color:var(--marrom);line-height:1;
+  }
+  .stat small{
+    font-size:.7rem;font-weight:700;letter-spacing:.25em;
+    text-transform:uppercase;color:var(--preto);
+  }
+  @media(max-width:820px){.sobre-grid{grid-template-columns:1fr}}
+
+  /* ---------- MÉTODO ---------- */
+  .metodo{background:var(--marrom-esc);color:var(--branco)}
+  .metodo h2{font-size:clamp(2rem,4.6vw,3.4rem);margin:1rem 0 .8rem}
+  .metodo h2 em{font-style:normal;color:var(--rosa)}
+  .metodo>.wrap>p{color:#D9C9BC;max-width:52ch}
+  .trb{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,3vw,3rem);margin-top:3.5rem}
+  .trb-letra{
+    font-weight:900;font-stretch:115%;
+    font-size:clamp(4.5rem,9vw,7.5rem);color:var(--rosa);line-height:1;
+  }
+  .trb h3{
+    font-size:1rem;letter-spacing:.3em;text-transform:uppercase;
+    margin:1rem 0 .7rem;font-weight:800;
+  }
+  .trb p{color:#D9C9BC;font-size:.92rem}
+  @media(max-width:720px){.trb{grid-template-columns:1fr}}
+
+  /* ---------- SERVIÇOS ---------- */
+  .servicos{background:var(--branco)}
+  .servicos h2{font-size:clamp(2rem,4.6vw,3.4rem);margin:1rem 0 3rem}
+  .servicos h2 .script{font-size:clamp(2.8rem,6vw,4.6rem)}
+  .serv-row{
+    display:grid;grid-template-columns:80px 1.1fr 1.4fr auto;
+    gap:1.5rem;align-items:center;
+    padding:2rem .8rem;border-top:1px solid var(--tint);
+    text-decoration:none;transition:background .25s;
+  }
+  .serv-row:last-of-type{border-bottom:1px solid var(--tint)}
+  .serv-row:hover{background:var(--tint)}
+  .serv-num{font-weight:900;font-stretch:115%;font-size:1.6rem;color:var(--rosa)}
+  .serv-row h3{
+    font-weight:900;font-stretch:115%;text-transform:uppercase;
+    font-size:clamp(1.1rem,2.2vw,1.5rem);line-height:1.05;
+  }
+  .serv-row p{color:var(--cinza);font-size:.92rem}
+  .serv-tag{
+    font-size:.62rem;font-weight:800;letter-spacing:.25em;text-transform:uppercase;
+    border:1.5px solid var(--preto);padding:.45rem .8rem;white-space:nowrap;
+  }
+  .serv-row.destaque{background:var(--rosa);color:var(--branco);border-color:var(--rosa)}
+  .serv-row.destaque .serv-num{color:var(--branco)}
+  .serv-row.destaque p{color:#FFE0EC}
+  .serv-row.destaque .serv-tag{border-color:var(--branco)}
+  .serv-row.destaque:hover{background:var(--preto)}
+  @media(max-width:820px){
+    .serv-row{grid-template-columns:52px 1fr;grid-template-rows:auto auto}
+    .serv-row p{grid-column:2}
+    .serv-tag{display:none}
+  }
+
+  /* ---------- CRIADORES ---------- */
+  .criadores{background:var(--rosa);color:var(--preto);position:relative;overflow:hidden}
+  .criadores .eyebrow{color:var(--branco)}
+  .criadores h2{
+    font-size:clamp(2.2rem,6vw,4.6rem);margin:1rem 0 1.4rem;color:var(--preto);
+  }
+  .criadores h2 .script{color:var(--branco);font-size:clamp(3rem,7.5vw,6rem)}
+  .criadores .intro{max-width:56ch;font-size:clamp(.95rem,1.4vw,1.08rem);margin-bottom:.8rem}
+  .criadores .quote{
+    max-width:56ch;font-weight:800;font-size:1.05rem;
+    border-left:5px solid var(--preto);padding-left:1.2rem;margin:1.8rem 0 3rem;
+  }
+  .pilares{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem}
+  .pilar{background:var(--branco);padding:1.6rem 1.4rem;display:flex;flex-direction:column;gap:.7rem}
+  .pilar:last-child{background:var(--preto);color:var(--branco)}
+  .pilar b.num{font-weight:900;font-stretch:115%;font-size:1.7rem;color:var(--rosa);line-height:1}
+  .pilar h3{
+    font-weight:900;font-stretch:115%;text-transform:uppercase;
+    font-size:.92rem;line-height:1.15;
+  }
+  .pilar p{font-size:.8rem;color:var(--cinza)}
+  .pilar:last-child p{color:#E8D8CC}
+  .fases{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem;
+  }
+  .fase{border:2px solid var(--preto);padding:1.3rem 1.2rem;background:transparent}
+  .fase small{
+    display:inline-block;background:var(--preto);color:var(--rosa);
+    font-size:.6rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;
+    padding:.35rem .6rem;margin-bottom:.7rem;
+  }
+  .fase h4{font-weight:900;font-stretch:115%;text-transform:uppercase;font-size:.9rem;margin-bottom:.4rem}
+  .fase p{font-size:.78rem}
+  .criadores .cta-line{margin-top:3rem;text-align:center}
+  @media(max-width:1000px){.pilares{grid-template-columns:repeat(2,1fr)}.pilar:last-child{grid-column:span 2}}
+  @media(max-width:820px){.fases{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.pilares,.fases{grid-template-columns:1fr}.pilar:last-child{grid-column:span 1}}
+
+  /* ---------- CASES ---------- */
+  .cases{background:var(--papel)}
+  .cases h2{font-size:clamp(2rem,4.6vw,3.4rem);margin:1rem 0 3rem}
+  .cases h2 .script{font-size:clamp(2.8rem,6vw,4.6rem)}
+  .case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .case{
+    background:var(--branco);padding:2.2rem 1.9rem;
+    display:flex;flex-direction:column;gap:1rem;
+    transition:transform .25s, box-shadow .25s;
+  }
+  .case:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(23,19,16,.12)}
+  .case .num-grande{
+    font-weight:900;font-stretch:115%;
+    font-size:clamp(2.4rem,4.5vw,3.4rem);line-height:1;color:var(--preto);
+  }
+  .case:nth-child(2) .num-grande{color:var(--rosa)}
+  .case h3{
+    font-weight:900;font-stretch:115%;text-transform:uppercase;font-size:1.05rem;
+  }
+  .case .setor{font-size:.68rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--marrom)}
+  .case p{font-size:.9rem;color:var(--cinza)}
+  .case footer{font-size:.72rem;color:#9A8B7E;margin-top:auto;padding-top:1rem}
+  @media(max-width:900px){.case-grid{grid-template-columns:1fr}}
+
+  /* ---------- DEPOIMENTOS ---------- */
+  .depos{background:var(--marrom-esc);color:var(--branco)}
+  .depos h2{font-size:clamp(2rem,4.6vw,3.2rem);margin:1rem 0 3rem}
+  .depos h2 .script{font-size:clamp(2.8rem,6vw,4.4rem)}
+  .depo-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+  .depo{background:#4A2E1D;padding:2.2rem 2rem}
+  .depo .aspas{font-weight:900;font-size:3.4rem;color:var(--rosa);line-height:.6;display:block;margin-bottom:1.2rem}
+  .depo p{font-style:italic;color:#EDE0D6;font-size:.95rem}
+  .depo b{
+    display:block;margin-top:1.6rem;color:var(--rosa);
+    font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;
+  }
+  .depo small{color:#C9B5A6;font-size:.78rem}
+  .depos .fonte{font-size:.7rem;color:#9A8B7E;margin-top:1.6rem;display:block}
+  @media(max-width:820px){.depo-grid{grid-template-columns:1fr}}
+
+  /* ---------- CTA FINAL ---------- */
+  .cta-final{background:var(--preto);color:var(--branco);text-align:center;position:relative;overflow:hidden}
+  .cta-final h2{font-size:clamp(2.6rem,8vw,6rem);margin-bottom:1rem}
+  .cta-final h2 .script{font-size:clamp(3.4rem,10vw,7.6rem)}
+  .cta-final .handle{
+    font-weight:900;font-stretch:115%;font-size:clamp(1.2rem,2.4vw,1.7rem);
+    color:var(--rosa);display:block;margin:2.2rem 0 .5rem;
+  }
+  .cta-final .links{color:#D9C9BC;font-size:.95rem}
+  .cta-final .links a{color:#D9C9BC;text-decoration:none;border-bottom:1px solid var(--rosa)}
+  .cta-final .links a:hover{color:var(--branco)}
+  .cta-final .btn{margin-top:2.4rem}
+  .rodape{
+    background:var(--preto);border-top:1px solid #2A2320;
+    padding:1.4rem 0;text-align:center;
+    font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:#9A8B7E;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="#top">Aléxia Gonçalves</a>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#criadores">Criadores</a></li>
+      <li><a href="#cases">Cases</a></li>
+    </ul>
+    <a class="btn" href="#contato">Bora conversar</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">@alexiagonn · estrategista sênior · Caxias do Sul, RS</span>
+    <h1 class="display">Marca boa é a que parece <span class="script">gente</span></h1>
+    <p class="sub">Estratégia, branding e assessoria de comunicação para marcas e criadores de conteúdo que querem crescer com consistência, sem perder a essência.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="#servicos">Ver serviços</a>
+      <a class="btn btn-ghost" href="#cases">Ver cases</a>
+    </div>
+    <span class="hero-credit">7+ anos de estratégia · método próprio TR&amp;B</span>
+  </div>
+  <div class="tape-zone" aria-hidden="true">
+    <div class="tape tape-rosa"><div class="tape-track">
+      <span>Branding</span><span>•</span><span>Estratégia</span><span>•</span><span>Conteúdo</span><span>•</span><span>Criadores</span><span>•</span><span>Research</span><span>•</span><span>Branding</span><span>•</span><span>Estratégia</span><span>•</span><span>Conteúdo</span><span>•</span><span>Criadores</span><span>•</span><span>Research</span><span>•</span>
+    </div></div>
+    <div class="tape tape-preta"><div class="tape-track">
+      <span>@alexiagonn</span><span>•</span><span>@alexiagonn</span><span>•</span><span>@alexiagonn</span><span>•</span><span>@alexiagonn</span><span>•</span><span>@alexiagonn</span><span>•</span><span>@alexiagonn</span><span>•</span><span>@alexiagonn</span><span>•</span><span>@alexiagonn</span><span>•</span>
+    </div></div>
+  </div>
+</header>
+
+<!-- MARCAS -->
+<div class="marcas-strip">
+  <span class="eyebrow">Marcas que já passaram por aqui</span>
+  <div class="marcas-list">
+    <span>Brinox</span><span>Grupo Miolo</span><span>Banco Moneo</span><span>RodOil</span>
+    <span>Haus Concept</span><span>London Cosméticos</span><span>Quiero Café</span><span>La Birra</span>
+    <span>Idélli Planejados</span><span>Braslux</span><span>Mercur</span><span>Juventude</span>
+    <span>Marisul</span><span>Locks Jewelry</span>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div>
+      <span class="eyebrow">Quem sou</span>
+      <h2 class="display">Dados, criatividade e uma leitura profunda de <span class="script">cultura</span></h2>
+      <p>Sou publicitária e estrategista sênior, com mais de 7 anos conduzindo a área de estratégia em agências. Gosto de conduzir experimentos de crescimento e impacto, combinando dados, criatividade e uma compreensão profunda de cultura, sempre direcionados ao objetivo de cada marca.</p>
+      <p>Já liderei projetos de branding, campanhas, pesquisas de campo, grupos focais, geração de demanda, ativações e treinamentos, do varejo ao B2B. E acredito que estratégia sem escuta é achismo bem formatado: por isso pesquisa, comunidade e comportamento estão no centro de tudo que eu faço.</p>
+      <p>Criei o método TR&amp;B, que integra trends, research e BI para construir estratégias inteligentes e verdadeiramente únicas para cada marca.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>7+</b><small>anos de mercado</small></div>
+      <div class="stat"><b>30 mil</b><small>leads em um só projeto</small></div>
+      <div class="stat"><b>20+</b><small>marcas atendidas</small></div>
+      <div class="stat"><b>2x</b><small>seguidores em projeto de branding digital</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section class="metodo">
+  <div class="wrap">
+    <span class="eyebrow">Metodologia própria</span>
+    <h2 class="display">O método <em>TR&amp;B</em></h2>
+    <p>Estratégia sem achismo: cada decisão nasce do cruzamento de três camadas.</p>
+    <div class="trb">
+      <div>
+        <div class="trb-letra">T</div>
+        <h3>Trends</h3>
+        <p>Leitura de tendências, cultura e comportamento pra entender pra onde o mercado e as pessoas estão indo.</p>
+      </div>
+      <div>
+        <div class="trb-letra">R</div>
+        <h3>Research</h3>
+        <p>Pesquisa de campo, formulários, grupos focais e escuta ativa de comunidades. Dados primários, não suposição.</p>
+      </div>
+      <div>
+        <div class="trb-letra">B</div>
+        <h3>BI</h3>
+        <p>Inteligência de dados dos canais e do negócio pra medir, ajustar e provar resultado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <span class="eyebrow">Serviços</span>
+    <h2 class="display">Como a gente pode <span class="script">trabalhar</span> juntos</h2>
+
+    <a class="serv-row" href="#contato">
+      <span class="serv-num">01</span>
+      <h3>Diagnóstico de marca</h3>
+      <p>Raio-x completo de posicionamento, canais e conteúdo, com plano de prioridades pra destravar o crescimento.</p>
+      <span class="serv-tag">Projeto pontual</span>
+    </a>
+    <a class="serv-row" href="#contato">
+      <span class="serv-num">02</span>
+      <h3>Branding completo</h3>
+      <p>Estratégia, posicionamento, personalidade, tom de voz e direcionamento criativo de ponta a ponta.</p>
+      <span class="serv-tag">Projeto</span>
+    </a>
+    <a class="serv-row" href="#contato">
+      <span class="serv-num">03</span>
+      <h3>Direção estratégica</h3>
+      <p>Acompanhamento mensal como estrategista da sua marca, do plano à execução, com análise e ajuste contínuos.</p>
+      <span class="serv-tag">Mensal</span>
+    </a>
+    <a class="serv-row destaque" href="#criadores">
+      <span class="serv-num">04</span>
+      <h3>Assessoria para criadores</h3>
+      <p>Comunicação, posicionamento e negócio para criadores de conteúdo. Diagnóstico, estratégia, rotina, mídia kit e negociação.</p>
+      <span class="serv-tag">Mensal</span>
+    </a>
+  </div>
+</section>
+
+<!-- CRIADORES -->
+<section class="criadores" id="criadores">
+  <div class="wrap">
+    <span class="eyebrow">Assessoria de comunicação</span>
+    <h2 class="display">Para criadores de <span class="script">conteúdo</span></h2>
+    <p class="intro">Criador de conteúdo não é mais só perfil: é marca, é mídia e é negócio. Quem trata a própria comunicação com estratégia cresce com consistência, negocia melhor e para de depender de sorte no algoritmo.</p>
+    <p class="quote">Marcas que não são creators vão perder espaço pra creators que são marcas. E isso já está acontecendo.</p>
+
+    <div class="pilares">
+      <div class="pilar">
+        <b class="num">01</b>
+        <h3>Diagnóstico</h3>
+        <p>Raio-x de perfil, conteúdo, audiência e receita. Onde você está e o que está travando o crescimento.</p>
+      </div>
+      <div class="pilar">
+        <b class="num">02</b>
+        <h3>Estratégia</h3>
+        <p>Posicionamento, territórios de conteúdo, tom de voz e metas claras pra construir autoridade.</p>
+      </div>
+      <div class="pilar">
+        <b class="num">03</b>
+        <h3>Rotina de conteúdo</h3>
+        <p>Editorias, calendário e formatos por canal. Constância sem burnout e sem depender de inspiração.</p>
+      </div>
+      <div class="pilar">
+        <b class="num">04</b>
+        <h3>Mídia kit</h3>
+        <p>Apresentação comercial profissional, com números, cases e pacotes que valorizam o seu trabalho.</p>
+      </div>
+      <div class="pilar">
+        <b class="num">05</b>
+        <h3>Negociação com terceiros</h3>
+        <p>Apoio em propostas, precificação e conversas com marcas, agências e parceiros. Ninguém negocia sozinho.</p>
+      </div>
+    </div>
+
+    <div class="fases">
+      <div class="fase">
+        <small>Semanas 1 e 2</small>
+        <h4>Imersão e diagnóstico</h4>
+        <p>Entrevista, análise de perfil e dados. Entrega do raio-x com prioridades.</p>
+      </div>
+      <div class="fase">
+        <small>Semanas 3 e 4</small>
+        <h4>Estratégia</h4>
+        <p>Posicionamento, territórios de conteúdo e plano de crescimento aprovados juntos.</p>
+      </div>
+      <div class="fase">
+        <small>Mês 2</small>
+        <h4>Rotina + mídia kit</h4>
+        <p>Calendário editorial rodando e mídia kit pronto pra prospectar marcas.</p>
+      </div>
+      <div class="fase">
+        <small>Mês 3 em diante</small>
+        <h4>Gestão contínua</h4>
+        <p>Acompanhamento mensal, análise de resultados e apoio em negociações.</p>
+      </div>
+    </div>
+
+    <div class="cta-line">
+      <a class="btn btn-dark" href="#contato">Quero assessoria</a>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="cases" id="cases">
+  <div class="wrap">
+    <span class="eyebrow">Portfólio</span>
+    <h2 class="display">Estratégia que vira <span class="script">número</span></h2>
+    <div class="case-grid">
+      <article class="case">
+        <span class="setor">Varejo · Campanha hiperlocal</span>
+        <span class="num-grande">+30 mil</span>
+        <h3>Leads captados</h3>
+        <p>Campanha hiperlocalizada para uma rede de supermercados, superando as expectativas da marca em captação e engajamento.</p>
+        <footer>Estratégia: Aléxia Gonçalves</footer>
+      </article>
+      <article class="case">
+        <span class="setor">Haus Concept · Grupo Brinox</span>
+        <span class="num-grande">2x</span>
+        <h3>Seguidores no Instagram</h3>
+        <p>Construção de identidade de marca nova, com conceito conectado ao zeitgeist. A base dobrou e o ganho mensal saltou de 300+ para 2.000+ seguidores.</p>
+        <footer>Projeto realizado na agência Bumbo</footer>
+      </article>
+      <article class="case">
+        <span class="setor">Banco Moneo · Experiência de marca</span>
+        <span class="num-grande">O palco é seu</span>
+        <h3>Convenção de vendas</h3>
+        <p>Conceito inspirado em festivais e turnês pra celebrar um time de alta performance: convite-ingresso, identidade própria e experiência de ponta a ponta.</p>
+        <footer>Projeto realizado na agência Bumbo</footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depos">
+  <div class="wrap">
+    <span class="eyebrow">O que dizem sobre mim</span>
+    <h2 class="display">Palavra de quem já <span class="script">trabalhou comigo</span></h2>
+    <div class="depo-grid">
+      <div class="depo">
+        <span class="aspas">"</span>
+        <p>Criativa e atenta a todos os detalhes, está sempre disposta a encontrar os melhores caminhos estratégicos para as necessidades dos clientes. Busca embasar suas escolhas de forma segura e com pesquisas que demonstrem fatos e resultados relevantes.</p>
+        <b>Rodrigo Castro</b>
+        <small>Planner · Marca, Estratégia e Conteúdo</small>
+      </div>
+      <div class="depo">
+        <span class="aspas">"</span>
+        <p>Aléxia é uma das melhores profissionais com que já tive a oportunidade de trabalhar. Organização, respeito, empatia e empenho são alguns dos pilares de sua gestão, sendo uma grande referência para minha carreira.</p>
+        <b>Felipe Trentin</b>
+        <small>Analista de Marketing · Tráfego Pago e Dados</small>
+      </div>
+    </div>
+    <span class="fonte">Recomendações públicas no LinkedIn</span>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final" id="contato">
+  <div class="wrap">
+    <h2 class="display">Bora construir <span class="script">juntos?</span></h2>
+    <span class="handle">@alexiagonn</span>
+    <p class="links">
+      <a href="https://www.linkedin.com/in/alexiagonn/" target="_blank" rel="noopener">linkedin.com/in/alexiagonn</a><br>
+      Caxias do Sul, RS · atendimento em todo o Brasil
+    </p>
+    <a class="btn" href="https://www.linkedin.com/in/alexiagonn/" target="_blank" rel="noopener">Chamar no LinkedIn</a>
+  </div>
+</section>
+
+<footer class="rodape">Aléxia Gonçalves · Estrategista Sênior · 2026</footer>
+
+</body>
+  </html>
